@@ -1,0 +1,4 @@
+com\example\tictactoe\model\Player.class
+com\example\tictactoe\controller\PlayerController.class
+com\example\tictactoe\repository\PlayerRepository.class
+com\example\tictactoe\Application.class
